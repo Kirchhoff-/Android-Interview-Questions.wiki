@@ -1,0 +1,71 @@
+## Main
+- [What is the difference between JDK, JRE and JVM?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20JDK%2C%20JRE%20and%20JVM.md)
+- [What is the difference between Abstract class and Interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Abstract%20class%20and%20Interfaces.md)
+- [Describe method signature](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Method%20signature.md)
+- [What is the difference between overriding and overloading?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20overriding%20and%20overloading.md)
+- [Describe access modifies](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Access%20modifiers.md)
+- [Can a constructor be inherited?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Can%20a%20constructor%20be%20inherited.md)
+- [Can a static method be overridden?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Can%20a%20static%20method%20be%20overridden.md)
+- [What is casting?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20casting.md)
+- [What methods of Object class do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20the%20methods%20of%20Object%20class.md)
+- [What do you know about anonymous classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20anonymous%20classes.md)
+- [What is the difference between final, finally and finalize?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20final%2C%20finally%20and%20finalize.md)
+- [What is the difference between int and Integer?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20int%20and%20Integer.md)
+- [What is the difference between inner classes and static nested classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20static%20and%20regular%20nested%20classes.md)
+- [What do you know about try-catch-finally?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/try-catch-finally.md)
+- [Describe exception hierarchy](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Exception.%20Checked%20and%20Unchecked..md)
+- [Describe java memory model](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Memory%20model.md)
+- [What is Java's Garbage Collection?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20Java's%20Garbage%20Collection.md)
+- [What references types do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/References%20types.md)
+- [What is lambda expressions?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20lambda%20expressions.md)
+- [What is functional interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20functional%20interface.md)
+- [What do you know about String pool?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20String%20Pool.md)
+- [What is the difference between String, StringBuilder and StringBuffer?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20String%2C%20StringBuilder%20and%20StringBuffer.md)
+- [What is immutable object?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20immutable%20object.md)
+- [What does transient keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20transient%20keyword.md)
+
+## Collections
+- [What is the difference between Array and ArrayList?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Different%20between%20Array%20and%20ArrayList.md)
+- [What are the basic interfaces of Java Collections Framework?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20the%20basic%20interfaces%20of%20Java%20Collections%20Framework.md)
+
+### List
+- [Describe List interface](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20List%20interface.md)
+- [What do you know about ArrayList?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20ArrayList.md)
+- [What do you know about LinkedList?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20LinkedList.md)
+- [What is the difference between ArrayList and LinkedList?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/ArrayList%20vs%20LinkedList.md)
+- [What do you know about Stack?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Stack.md)
+- [What do you know about Vector?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Vector.md)
+
+### Map
+- [Describe Map interface](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20map%20interface%20from%20java%20collection.md)
+- [Describe how HashMap works](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/How%20HashMap%20works.md)
+- [What do you know about TreeMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20TreeMap.md)
+- [What do you know about ConcurrentHashMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20ConcurrentHashMap.md)
+- [What do you know about Hashtable?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Hashtable.md)
+- [What is the difference between Hashtable vs ConcurrentHashMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Hashtable%20vs%20ConcurrentHashMap.md)
+- [What do you know about EnumMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20EnumMap.md)
+- [What do you know about LinkedHashMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20LinkedHashMap.md)
+
+### Set
+- [Describe Set interface](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20set%20interface%20from%20java%20collection.md)
+- [What do you know about HashSet?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20HashSet.md)
+- [What do you know about TreeSet?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20TreeSet.md)
+- [What is the difference between HashSet and TreeSet?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/HashSet%20vs%20TreeSet.md)
+- [What do you know about EnumSet?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20EnumSet.md)
+- [What do you know about LinkedHashSet?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20LinkedHashSet.md)
+
+## Interfaces
+- [What do you know about Comparable interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Comparable%20interface%20in%20java.md)
+- [What do you know about Comparator interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Comparator%20interface.md)
+- [What is the difference between Comparable and Comparator interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Comparable%20and%20Comparator%20interface.md)
+- [What do you know about Serializable interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Serializable%20interface.md)
+- [What is the difference between Stream and Iterator?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20a%20Stream%20and%20an%20Iterator.md)
+- [What do you know about Clonable interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Clonaeble%20interface.md)
+- [What do you know about Executor interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Executor%20interface.md)
+
+## Multithreading
+- [What does the synchronized keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20does%20the%20keyword%20synchronized%20mean.md)
+- [What does the volatile keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20volatile%20keyword.md)
+- [What is object monitor?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20object%20monitor.md)
+- [What is semaphore?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Semaphore.md)
+- [What is the difference between Semaphore and Monitor](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Semaphore%20and%20Monitor.md)
