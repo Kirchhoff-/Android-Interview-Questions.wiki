@@ -12,6 +12,7 @@
 - [What is the difference between == and === ?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20difference%20between%20%3D%3D%20and%20%3D%3D%3D.md)
 - [What is infix function?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20infix%20function.md)
 - [What is init block?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20init%20block.md)
+- [What do you know about delegated properties?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20delegated%20properties.md)
 
 ## Classes
 - [What do you know about data classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20data%20classes.md)
