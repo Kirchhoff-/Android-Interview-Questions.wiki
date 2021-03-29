@@ -10,6 +10,7 @@
 - [What is the difference between Dialog and DialogFragment?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20the%20difference%20between%20Dialog%20%26%20DialogFragment.md)
 - [What is savedInstanceState bundle?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20savedInstanceState%20bundle.md)
 - [What is Widget?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Widget.md)
+- [What do you know about FileProvider?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20FileProvider.md)
 
 ## View & ViewGroup
 - [What is View?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20View.md)
