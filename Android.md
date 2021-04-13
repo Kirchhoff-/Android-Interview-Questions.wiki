@@ -38,6 +38,7 @@
 - [What is the difference between Room and SQLite?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Difference%20between%20Room%20and%20SQLite.md)
 - [What is WorkManager?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20WorkManager.md)
 - [What is data binding?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20data%20binding.md)
+- [What do you know about DataStore?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20you%20know%20about%20DataStore.md)
 
 ## Android manifest
 - [What do you know about AndroidManifest?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20AndroidManifest.md)
