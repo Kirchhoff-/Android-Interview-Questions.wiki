@@ -11,6 +11,7 @@
 - [What do you know about TCP?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20TCP.md)
 - [What do you know about UDP?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20UDP.md)
 - [What is the difference between TCP and UDP?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20TCP%20and%20UDP.md)
+- [What do you know about URI?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20URI.md)
 - [What do you know about SOAP?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20SOAP.md)
 - [What do you know about REST?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20REST.md)
 - [What is the difference between SOAP and REST?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/SOAP%20vs%20REST.md)
