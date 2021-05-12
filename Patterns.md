@@ -12,6 +12,8 @@
 - [What do you know about Strategy pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Strategy%20pattern.md)
 - [What do you know about Template method pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Template%20method%20pattern.md)
 - [What do you know about Visitor method pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Visitor%20pattern.md)
+- [What do you know about Chain of Responsibility pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Chain%20of%20Responsibility%20pattern.md)
+
 
 ## Creational
 - [What do you know about Abstract factory pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Abstract%20factory%20pattern.md)
