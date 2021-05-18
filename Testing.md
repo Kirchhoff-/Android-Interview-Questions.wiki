@@ -5,6 +5,7 @@
 - [What is the difference between mock, fake and stub?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Testing/Difference%20between%20mock%2C%20fake%20and%20stub.md)
 - [What is the difference between unit testing and functional testing?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Testing/Unit%20testing%20vs%20Functional%20testing.md)
 - [Describe test driven development](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Testing/Describe%20Test%20Driven%20Development.md)
+- [What is A/B testing?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Testing/What%20is%20A_B%20testing.md)
 
 ## Libraries
 - [What is JUnit?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Testing/What%20is%20JUnit.md)
