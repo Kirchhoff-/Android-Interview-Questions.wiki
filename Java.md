@@ -23,6 +23,7 @@
 - [What is the difference between String, StringBuilder and StringBuffer?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20String%2C%20StringBuilder%20and%20StringBuffer.md)
 - [What is immutable object?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20immutable%20object.md)
 - [What does transient keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20transient%20keyword.md)
+- [What do you know about record?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20java%20record.md)
 
 ## Collections
 - [What is the difference between Array and ArrayList?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Different%20between%20Array%20and%20ArrayList.md)
