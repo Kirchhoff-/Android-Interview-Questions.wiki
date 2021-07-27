@@ -1,6 +1,7 @@
 ## Main
 - [What is the difference between JDK, JRE and JVM?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20JDK%2C%20JRE%20and%20JVM.md)
 - [What is the difference between Abstract class and Interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Abstract%20class%20and%20Interfaces.md)
+- [Do objects get passed by reference or value?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Do%20objects%20get%20passed%20by%20reference%20or%20value.md)
 - [Describe method signature](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Method%20signature.md)
 - [What is the difference between overriding and overloading?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20overriding%20and%20overloading.md)
 - [Describe access modifies](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Access%20modifiers.md)
