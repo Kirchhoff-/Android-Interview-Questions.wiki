@@ -20,6 +20,7 @@
 - [What do you know about Builder pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Builder%20pattern.md)
 - [What do you know about Prototype pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Prototype%20pattern.md)
 - [What do you know about Singleton pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Singleton%20pattern.md)
+- [What do you know about Factory method pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Factory%20method%20pattern.md)
 
 ## Structural
 - [What do you know about Adapter pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Adapter%20pattern.md)
