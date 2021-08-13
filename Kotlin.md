@@ -42,3 +42,6 @@
 - [val mutableList vs var immutableList. When to use which one?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/val%20mutableList%20vs%20var%20immutableList.%20When%20to%20use%20which.md)
 - [What is the difference between fold and reduce?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Difference%20between%20fold%20and%20reduce%20in%20Kotlin.md)
 - [What is the difference between map and flatMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/map%20vs%20flatMap%20in%20collections.md)
+
+## Code
+- [Code questions](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/code/Questions.md)
