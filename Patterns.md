@@ -29,3 +29,6 @@
 - [What do you know about Facade pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Facade%20pattern.md)
 - [What do you know about Proxy pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Proxy%20pattern.md)
 - [What do you know about Flyweight pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Flyweight%20pattern.md)
+
+## Architectural
+- [What do you know about MVP pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/MVP%20pattern.md)
