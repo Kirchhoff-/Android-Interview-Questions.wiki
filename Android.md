@@ -19,6 +19,7 @@
 - [What is ViewGroup? How are they different from Views?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20ViewGroup%20How%20are%20they%20different%20from%20Views.md)
 - [What is RecyclerView?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20RecyclerView.md)
 - [What is the difference between RecyclerView and ListView?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/How%20does%20RecyclerView%20differ%20from%20ListView.md)
+- [What do you know about RecyclerView ItemDecoration?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20RecyclerView%20ItemDecoration.md)
 - [What do you know about DiffUtil?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20DiffUtil.md)
 - [What is ViewStub?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20ViewStub.md)
 - [What do you know about Chrome custom tabs?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Chrome%20custom%20tabs.md)
