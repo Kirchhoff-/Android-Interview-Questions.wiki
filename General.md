@@ -31,3 +31,4 @@
 
 ## Other
 - [Describe Scrum and Kanban principles](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/Describe%20Scrum%20and%20Kanban.md)
+- [What do you know about Symmetric Key Encryption?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20Symmetric%20Key%20Encryption.md)
