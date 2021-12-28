@@ -42,6 +42,7 @@
 - [What is WorkManager?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20WorkManager.md)
 - [What is data binding?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20data%20binding.md)
 - [What do you know about DataStore?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20you%20know%20about%20DataStore.md)
+- [What do you know about App Startup?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20App%20Startup.md)
 
 ## Android manifest
 - [What do you know about AndroidManifest?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20AndroidManifest.md)
