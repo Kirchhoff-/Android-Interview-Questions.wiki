@@ -16,5 +16,7 @@
 - [Give an example of utility operators](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/Give%20example%20of%20utility%20operators.md)
 - [What is the difference between repeatWhen and retryWhen?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/RepeatWhen%20vs%20RetryWhen.md)
 - [What is the difference between concat and merge?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What's%20the%20difference%20between%20Concat%20Vs%20Merge.md)
+- [What do you know about subscribeOn operator?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What%20do%20you%20know%20about%20subscribeOn%20operator.md)
+- [What do you know about observeOn operator?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What%20do%20you%20know%20about%20observeOn%20operator.md)
 - [What is the difference between observeOn and subscribeOn?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What's%20the%20difference%20between%20observeOn%20and%20subscribeOn.md)
 - [What is the difference between flatMap, concatMap and switchMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What%E2%80%99s%20the%20difference%20between%20flatMap()%2C%20concatMap()%20and%20switchMap().md)
