@@ -36,7 +36,7 @@
 - [What is the difference between suspending and blocking?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20suspending%20vs.%20blocking.md)
 - [What do you know about Channels?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20Channels.md)
 - [What do you know about Flow?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20Flow.md)
-- [What do you know about StateFlow?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20StateFlow.md)
+- [What do you know about StateFlow and SharedFlow?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20StateFlow%20and%20SharedFlow.md)
 
 ## Collections
 - [What do you know about collections?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Kotlin%20collections.md)
