@@ -41,6 +41,7 @@
 - [What do you know about Converters in Room?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Converters%20in%20Room.md)
 - [What is WorkManager?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20WorkManager.md)
 - [What is data binding?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20data%20binding.md)
+- [What do you know about View Binding?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20View%20Binding.md)
 - [What do you know about DataStore?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20you%20know%20about%20DataStore.md)
 - [What do you know about App Startup?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20App%20Startup.md)
 
