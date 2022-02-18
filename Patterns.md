@@ -1,5 +1,6 @@
 ## Main
 - [What types of design patterns do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Types%20of%20Design%20Patterns.md)
+- [What do you know about Service Locator pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Service%20locator%20pattern.md)
 
 ## Behavioral
 - [What do you know about Command pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Command%20pattern.md)
