@@ -7,6 +7,7 @@
 - [What is the difference between aggregation and composition?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20Aggregation%20and%20Composition.md)
 - [What is the difference between abstraction and encapsulation?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20abstraction%20and%20encapsulation.md)
 - [What do you know about DI (Dependency injection)?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20DI.md)
+- [What is the difference between Dependency injection and Service locator?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20DI%20and%20Service%20Locator.md)
 
 ## Net
 - [What do you know about TCP?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20TCP.md)
