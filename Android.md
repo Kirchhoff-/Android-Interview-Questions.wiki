@@ -44,6 +44,7 @@
 - [What do you know about View Binding?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20View%20Binding.md)
 - [What do you know about DataStore?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20you%20know%20about%20DataStore.md)
 - [What do you know about App Startup?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20App%20Startup.md)
+- [What do you know about Activity Result APIs?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Activity%20Result%20APIs.md)
 
 ## Android manifest
 - [What do you know about AndroidManifest?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20AndroidManifest.md)
