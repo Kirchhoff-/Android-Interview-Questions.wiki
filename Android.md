@@ -28,6 +28,7 @@
 - [What is Overdraw?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Overdraw.md)
 - [What is Spannable?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Spannable.md)
 - [What is dark theme?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20dark%20theme.md)
+- [What do you know about slices?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20slices.md)
 
 ## Architecture components
 - [What is Jetpack?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Jetpack.md)
