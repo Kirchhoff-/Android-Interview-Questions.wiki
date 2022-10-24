@@ -1,5 +1,5 @@
 ## Main
-- [Describe null safety](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Null%20safety.md)
+- [Describe nullability and null safety](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Describe%20nullability%20and%20null%20safety.md)
 - [What is the difference between nested classes and inner classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Difference%20between%20Nested%20Class%20and%20Inner%20Class.md)
 - [What's Companion Objects?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20Companion%20Objects.md)
 - [What scope function do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Scope%20functions.md)
