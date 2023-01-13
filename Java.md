@@ -27,6 +27,7 @@
 - [What do you know about record?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20java%20record.md)
 - [What do you know about default method in interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20default%20method%20in%20interface.md)
 - [What do you know about generics?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Generics.md)
+- [What do you know about wildcard?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20wildcard.md)
 
 ## Collections
 - [What is the difference between Array and ArrayList?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Different%20between%20Array%20and%20ArrayList.md)
