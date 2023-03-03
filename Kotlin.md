@@ -37,6 +37,7 @@
 ## Structured concurrency
 - [What are coroutines?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20are%20coroutines.md)
 - [What is the difference between suspending and blocking?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20suspending%20vs.%20blocking.md)
+- [What's difference between `launch` and `async`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20difference%20between%20launch%20and%20async.md)
 - [What do you know about Channels?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20Channels.md)
 - [What do you know about Flow?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20Flow.md)
 - [What do you know about StateFlow and SharedFlow?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20StateFlow%20and%20SharedFlow.md)
