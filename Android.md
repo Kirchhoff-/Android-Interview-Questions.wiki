@@ -34,6 +34,7 @@
 ## Compose
 - [What is Jetpack Compose?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Jetpack%20Compose.md)
 - [Describe jetpack compose phases](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Describe%20jetpack%20compose%20phases.md)
+- [What do you know about side effects in jetpack compose?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20side%20effects%20in%20jetpack%20compose.md)
 
 ## Architecture components
 - [What is Jetpack?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Jetpack.md)
