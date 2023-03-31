@@ -11,3 +11,6 @@ Android interview topics:
 - [Testing](https://github.com/Kirchhoff-/Android-Interview-Questions/wiki/Testing)
 - [Rx](https://github.com/Kirchhoff-/Android-Interview-Questions/wiki/Rx)
 - [Libraries](https://github.com/Kirchhoff-/Android-Interview-Questions/wiki/Libraries)
+
+Android interview examples: 
+- [Junior android developer](https://github.com/Kirchhoff-/Android-Interview-Questions/wiki/Junior-android-developer-interview-questions)
