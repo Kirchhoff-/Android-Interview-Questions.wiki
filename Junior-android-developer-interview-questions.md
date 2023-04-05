@@ -17,7 +17,7 @@ If you have a list of questions for a junior android developer that you want to 
 > - [Overriding vs Overloading in Java](https://www.digitalocean.com/community/tutorials/overriding-vs-overloading-in-java)
 > - [What is the difference between Method Overloading And Overriding?](https://www.edureka.co/blog/method-overloading-and-overriding-in-java/)
 
-3. **What do you know about `interface` keyword?**
+3. [**What do you know about `interface` keyword?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20interface.md)
 > - [Java Interfaces](https://www.baeldung.com/java-interfaces)
 > - [Java Interfaces](https://jenkov.com/tutorials/java/interfaces.html)
 > - [Interface (Java)](https://en.wikipedia.org/wiki/Interface_(Java))
