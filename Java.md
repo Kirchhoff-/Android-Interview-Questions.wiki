@@ -1,6 +1,5 @@
 ## Main
 - [What is the difference between JDK, JRE and JVM?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20JDK%2C%20JRE%20and%20JVM.md)
-- [What is the difference between Abstract class and Interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Abstract%20class%20and%20Interfaces.md)
 - [Do objects get passed by reference or value?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Do%20objects%20get%20passed%20by%20reference%20or%20value.md)
 - [Describe method signature](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Method%20signature.md)
 - [What is the difference between overriding and overloading?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20overriding%20and%20overloading.md)
@@ -19,13 +18,11 @@
 - [What is Java's Garbage Collection?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20Java's%20Garbage%20Collection.md)
 - [What references types do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/References%20types.md)
 - [What is lambda expressions?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20lambda%20expressions.md)
-- [What is functional interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20functional%20interface.md)
 - [What do you know about String pool?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20String%20Pool.md)
 - [What is the difference between String, StringBuilder and StringBuffer?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20String%2C%20StringBuilder%20and%20StringBuffer.md)
 - [What is immutable object?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20immutable%20object.md)
 - [What does transient keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20transient%20keyword.md)
 - [What do you know about record?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20java%20record.md)
-- [What do you know about default method in interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20default%20method%20in%20interface.md)
 - [What do you know about generics?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Generics.md)
 - [What do you know about wildcard?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20wildcard.md)
 - [What is memory leak?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20memory%20leak.md)
@@ -62,6 +59,10 @@
 - [What do you know about LinkedHashSet?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20LinkedHashSet.md)
 
 ## Interfaces
+- [What is `interface`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20interface.md)
+- [What is functional interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20functional%20interface.md)
+- [What do you know about default method in interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20default%20method%20in%20interface.md)
+- [What is the difference between Abstract class and Interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Abstract%20class%20and%20Interfaces.md)
 - [What do you know about Comparable interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Comparable%20interface%20in%20java.md)
 - [What do you know about Comparator interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Comparator%20interface.md)
 - [What is the difference between Comparable and Comparator interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Comparable%20and%20Comparator%20interface.md)
