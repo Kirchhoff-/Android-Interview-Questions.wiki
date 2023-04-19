@@ -2,6 +2,7 @@
 - [What are the main components of Android application?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Main%20components%20of%20Android%20application.md)
 - [What is Activity?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Activity.md)
 - [Describe Activity lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Activity%20Lifecycle.md)
+- [What is Fragment?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Fragment.md)
 - [Describe Fragment lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Fragment%20Lifecycle.md)
 - [What is BroadcastReceiver?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20BroadcastReceiver.md)
 - [What is ContentProvider?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20ContentProvider.md)
