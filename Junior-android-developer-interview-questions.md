@@ -75,7 +75,7 @@ If you have a list of questions for a junior android developer that you want to 
 > - [Introduction to activities](https://developer.android.com/guide/components/activities/intro-activities)
 > - [Activity](https://developer.android.com/reference/android/app/Activity)
 
-16. **What is Fragment?**
+16. [**What is Fragment?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Fragment.md)
 > - [Fragments](https://developer.android.com/guide/fragments)
 > - [Building dynamic user interfaces in Android with fragments - Tutorial](https://www.vogella.com/tutorials/AndroidFragments/article.html)
 
