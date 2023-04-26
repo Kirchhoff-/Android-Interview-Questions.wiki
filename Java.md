@@ -6,6 +6,7 @@
 - [Describe access modifies](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Access%20modifiers.md)
 - [Can a constructor be inherited?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Can%20a%20constructor%20be%20inherited.md)
 - [Can a static method be overridden?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Can%20a%20static%20method%20be%20overridden.md)
+- [What is `enum`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20enum.md)
 - [What is casting?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20casting.md)
 - [What methods of Object class do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20the%20methods%20of%20Object%20class.md)
 - [What do you know about anonymous classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20anonymous%20classes.md)
