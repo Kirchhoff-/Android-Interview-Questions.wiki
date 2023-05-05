@@ -2,8 +2,6 @@
 - [What are the main components of Android application?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Main%20components%20of%20Android%20application.md)
 - [What is Activity?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Activity.md)
 - [Describe Activity lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Activity%20Lifecycle.md)
-- [What is Fragment?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Fragment.md)
-- [Describe Fragment lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Fragment%20Lifecycle.md)
 - [What is BroadcastReceiver?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20BroadcastReceiver.md)
 - [What is ContentProvider?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20ContentProvider.md)
 - [What is Service?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Service.md)
@@ -31,6 +29,11 @@
 - [What is Spannable?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Spannable.md)
 - [What is dark theme?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20dark%20theme.md)
 - [What do you know about slices?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20slices.md)
+
+## Fragment
+- [What is Fragment?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Fragment.md)
+- [Describe Fragment lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Fragment%20Lifecycle.md)
+- [How to communicate with fragments?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/How%20to%20communicate%20with%20fragments.md)
 
 ## Compose
 - [What is Jetpack Compose?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Jetpack%20Compose.md)
