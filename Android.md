@@ -79,6 +79,7 @@
 - [What is proguard?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Proguard.md)
 
 ## Gradle 
+- [What is Gradle?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20gradle.md)
 - [What is the difference between build type, product flavor and build variant?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Build%20Type%2C%20Product%20Flavor%2C%20Build%20Variant.md)
 
 ## Android collections
