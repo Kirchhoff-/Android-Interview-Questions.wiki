@@ -82,6 +82,7 @@
 ## Gradle 
 - [What is Gradle?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20gradle.md)
 - [What is the difference between build type, product flavor and build variant?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Build%20Type%2C%20Product%20Flavor%2C%20Build%20Variant.md)
+- [What do you know about Version catalog?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Version%20catalog.md)
 
 ## Android collections
 - [What do you know about ArrayMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20ArrayMap.md)
