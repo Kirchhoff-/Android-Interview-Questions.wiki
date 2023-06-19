@@ -32,6 +32,7 @@
 - [What is the difference between Array and ArrayList?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Different%20between%20Array%20and%20ArrayList.md)
 - [What are the basic interfaces of Java Collections Framework?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20the%20basic%20interfaces%20of%20Java%20Collections%20Framework.md)
 - [Describe `Queue` interface from java collection](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20Queue%20interface%20from%20java%20collection.md)
+- [Describe `Deque` interface from java collection](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20Deque%20interface%20from%20java%20collection.md)
 
 ### List
 - [Describe List interface](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20List%20interface.md)
