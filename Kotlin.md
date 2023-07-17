@@ -18,6 +18,7 @@
 - [What do you know about JvmStatic and JvmField annotations?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20JvmStatic%20and%20JvmField%20annotations.md)
 - [What do you know about generics?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Generics.md)
 - [What is the difference between “*” and “Any” in generics](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20*%20and%20Any%20in%20generics.md)
+- [What is enum?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Enum.md)
 
 
 ## Classes
