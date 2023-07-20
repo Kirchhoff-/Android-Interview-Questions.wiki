@@ -33,6 +33,7 @@
 - [What are the basic interfaces of Java Collections Framework?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20the%20basic%20interfaces%20of%20Java%20Collections%20Framework.md)
 - [Describe `Queue` interface from java collection](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20Queue%20interface%20from%20java%20collection.md)
 - [Describe `Deque` interface from java collection](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20Deque%20interface%20from%20java%20collection.md)
+- [What do you know about `Iterator` interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Iterator%20interface.md)
 
 ### List
 - [Describe List interface](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Describe%20List%20interface.md)
