@@ -73,6 +73,7 @@
 - [What is the difference between Stream and Iterator?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20a%20Stream%20and%20an%20Iterator.md)
 - [What do you know about Clonable interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Clonaeble%20interface.md)
 - [What do you know about Executor interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Executor%20interface.md)
+- [What do you know about `Stream` interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20Stream%20interface.md)
 
 ## Multithreading
 - [What does the synchronized keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20does%20the%20keyword%20synchronized%20mean.md)
