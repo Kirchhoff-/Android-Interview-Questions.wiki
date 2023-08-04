@@ -77,7 +77,8 @@
 
 ## Multithreading
 - [What does the synchronized keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20does%20the%20keyword%20synchronized%20mean.md)
-- [What does the volatile keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20volatile%20keyword.md)
+- [What does the `volatile` keyword mean?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20volatile%20keyword.md)
 - [What is object monitor?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20object%20monitor.md)
 - [What is semaphore?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20Semaphore.md)
 - [What is the difference between Semaphore and Monitor](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Semaphore%20and%20Monitor.md)
+- [What do you know about double check pattern singleton?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20double%20check%20pattern%20singleton.md)
