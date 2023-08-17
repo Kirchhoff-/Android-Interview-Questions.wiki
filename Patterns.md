@@ -34,3 +34,4 @@
 ## Architectural
 - [What do you know about MVP pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/MVP%20pattern.md)
 - [What do you know about MVVM pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/MVVM%20pattern.md)
+- [What do you know about MVI pattern?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/MVI%20pattern.md)
