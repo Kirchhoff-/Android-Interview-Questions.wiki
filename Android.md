@@ -93,6 +93,7 @@
 - [What is the difference between Serializable and Parcelable?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Parcelable.md)
 - [Describe android modularization in general](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Describe%20android%20modularization%20in%20general.md)
 - [What modularization patterns do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20modularization%20patterns%20do%20you%20know.md)
+- [What types of modules do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20types%20of%20modules%20do%20you%20know.md)
 - [What do you know about App Bundles?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20App%20Bundles.md)
 - [What do you know about Play Feature Delivery?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Play%20Feature%20Delivery.md)
 - [What is Play App Signing?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Play%20App%20Signing.md)
