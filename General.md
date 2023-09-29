@@ -37,3 +37,4 @@
 - [What is encryption? What types of encryption keys do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20encryption.%20What%20types%20of%20encryption%20keys%20do%20you%20know.md)
 - [What do you know about symmetric key encryption?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20Symmetric%20Key%20Encryption.md)
 - [What do you know about asymmetric key encryption?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20asymmetric%20key%20encryption.md)
+- [What do you know about CI?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20CI.md)
