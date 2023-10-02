@@ -33,6 +33,7 @@
 - [What is the difference between git pull and git fetch?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20git%20pull%20and%20git%20fetch.md)
 
 ## Other
+- [What is Scrum?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20Scrum.md)
 - [Describe Scrum and Kanban principles](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/Describe%20Scrum%20and%20Kanban.md)
 - [What is encryption? What types of encryption keys do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20encryption.%20What%20types%20of%20encryption%20keys%20do%20you%20know.md)
 - [What do you know about symmetric key encryption?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20Symmetric%20Key%20Encryption.md)
