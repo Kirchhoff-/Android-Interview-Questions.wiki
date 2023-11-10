@@ -22,6 +22,7 @@
 - [What is the difference between GET and POST request?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20GET%20and%20POST%20request.md)
 - [What is the difference between HTTP and HTTPS?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20HTTP%20and%20HTTPS.md)
 - [What is the difference between PUT and POST request?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20PUT%20and%20POST%20request.md)
+- [What do you know about ssl certificates?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20ssl%20certificates.md)
 
 ## Multithreading
 - [What is the difference between concurrency and parallelism?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/Concurrency%20vs%20Parallelism.md)
