@@ -65,6 +65,7 @@
 - [What permission protection level do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20are%20the%20permission%20protection%20levels.md)
 - [What is installLocation tag?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20installLocation%20tag%20in%20AndroidManifest.md)
 - [What do you know about Auto Backup?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Auto%20Backup.md)
+- [What do you know about taskAffinity?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20taskAffinity.md)
 
 ## Intents
 - [What are Intents?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20are%20Intents.md)
