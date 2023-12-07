@@ -101,3 +101,4 @@
 - [What tools for multithreading do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20tools%20for%20multithreading%20do%20you%20know.md)
 - [What do you know about tasks and the back stack?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20tasks%20and%20the%20back%20stack.md)
 - [What do you know about accessibility?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20accessibility.md)
+- [What is ANR?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20ANR.md)
