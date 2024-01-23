@@ -61,7 +61,7 @@
 
 ## Android manifest
 - [What do you know about AndroidManifest?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20AndroidManifest.md)
-- [What launch modes do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20launch%20modes%20do%20you%20know%3F.md)
+- [What launch modes do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20launch%20modes%20do%20you%20know.md)
 - [What permission protection level do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20are%20the%20permission%20protection%20levels.md)
 - [What is installLocation tag?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20installLocation%20tag%20in%20AndroidManifest.md)
 - [What do you know about Auto Backup?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Auto%20Backup.md)
