@@ -62,11 +62,75 @@ If you have a list of questions for a middle android developer that you want to 
 > - [Understand the types of Launch Modes in an Android Activity](https://mohamedyousufmo.medium.com/understand-android-activity-launch-mode-c21fcecf04b8)
 > - [Android Activity Launch Mode](https://medium.com/android-news/android-activity-launch-mode-e0df1aa72242)
 
-13. [Describe `Fragment` lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Fragment%20Lifecycle.md)
+13. [**Describe `Fragment` lifecycle**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Fragment%20Lifecycle.md)
 > - [Fragment lifecycle](https://developer.android.com/guide/fragments/lifecycle)
 > - [Android Fragment Lifecycle](https://www.digitalocean.com/community/tutorials/android-fragment-lifecycle)
 
-14. [`View` lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/View%20lifecycle.md)
+14. [**Describe `View` lifecycle**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/View%20lifecycle.md)
 > - [The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
 > - [Android View Lifecycle](https://codentrick.com/android-view-lifecycle/)
 > - [Understanding View Lifecycle in Android](https://medium.com/@sahoosunilkumar/understanding-view-lifecycle-in-android-e42890aab16)
+
+15. [**What do you know about `DiffUtil`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20DiffUtil.md)
+> - [DiffUtil](https://developer.android.com/reference/androidx/recyclerview/widget/DiffUtil)
+> - [Using DiffUtil in Android RecyclerView](https://iammert.medium.com/using-diffutil-in-android-recyclerview-bdca8e4fbb00)
+
+16. [**What is `ViewModel`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%27s%20ViewModel.md)
+> - [ViewModel overview](https://developer.android.com/topic/libraries/architecture/viewmodel)
+> - [ViewModel](https://developer.android.com/reference/androidx/lifecycle/ViewModel)
+> - [ViewModels : A Simple Example](https://medium.com/androiddevelopers/viewmodels-a-simple-example-ed5ac416317e)
+
+17. [**What's Navigation component?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%27s%20Navigation%20component.md)
+> - [Navigation](https://developer.android.com/guide/navigation)
+> - [Learn Jetpack Navigation](https://developer.android.com/codelabs/android-navigation#0)
+
+18. [**What is Jetpack Compose?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Jetpack%20Compose.md)
+> - [Thinking in Compose](https://developer.android.com/jetpack/compose/mental-model)
+> - [Get started with Jetpack Compose](https://developer.android.com/jetpack/compose/documentation)
+
+# Architecture
+19. [**What is Dependency injection?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20DI.md)
+> - [Dependency injection](https://en.wikipedia.org/wiki/Dependency_injection)
+> - [Dependency Injection](https://www.tutorialsteacher.com/ioc/dependency-injection)
+> - [Dependency Injection](https://jenkov.com/tutorials/dependency-injection/index.html)
+> - [Dependency injection in Android](https://developer.android.com/training/dependency-injection)
+
+20. [**What types of design patterns do you know?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Types%20of%20Design%20Patterns.md)
+> - [Software design pattern](https://en.wikipedia.org/wiki/Software_design_pattern)
+> - [Design Patterns](https://sourcemaking.com/design_patterns)
+
+21. [**What do you know about Singleton pattern?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Singleton%20pattern.md)
+> - [Singleton pattern](https://en.wikipedia.org/wiki/Singleton_pattern)
+> - [Singleton Method Design Pattern in Java](https://www.geeksforgeeks.org/singleton-class-java/)
+> - [Singleton Design Pattern](https://sourcemaking.com/design_patterns/singleton)
+
+22. [**What do you know about Observer pattern?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/Observer%20pattern.md)
+> - [Observer pattern](https://en.wikipedia.org/wiki/Observer_pattern)
+> - [Observer Pattern | Set 1 (Introduction)](https://www.geeksforgeeks.org/observer-pattern-set-1-introduction/)
+
+23. [**What do you know about MVVM pattern?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Patterns/MVVM%20pattern.md)
+> - [Model–view–viewmodel](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93viewmodel)
+> - [Introduction to Model View View Model (MVVM)](https://www.geeksforgeeks.org/introduction-to-model-view-view-model-mvvm/)
+> - [MVVM (Model View ViewModel) Architecture Pattern in Android](https://www.geeksforgeeks.org/mvvm-model-view-viewmodel-architecture-pattern-in-android/)
+> - [Android Architecture Patterns Part 3: Model-View-ViewModel](https://medium.com/upday-devs/android-architecture-patterns-part-3-model-view-viewmodel-e7eeee76b73b)
+
+# RX
+24. [**What Observables types do you know?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/Observable%20types.md)
+> - [Observable](https://reactivex.io/documentation/observable.html)
+> - [Reactive X: RxJava Data Flows: Observable, Flowable, Single, Maybe and Completable](https://bugfender.com/blog/data-flows-in-rxjava2-observable-flowable-single-maybe-completable/)
+
+25. [**What Schedulers types do you know?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/Schedulers%20types.md)
+> - [Scheduler](https://reactivex.io/documentation/scheduler.html)
+> - [RxJava — Schedulers — What, when and how to use it?](https://medium.com/android-news/rxjava-schedulers-what-when-and-how-to-use-it-6cfc27293add)
+> - [Schedulers in RxJava](https://www.baeldung.com/rxjava-schedulers)
+
+26. [**What is the difference between cold and hot observables?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What%20is%20the%20difference%20between%20cold%20and%20hot%20observables.md)
+> - [RxJava: Hot vs Cold Observable](https://mouaad.aallam.com/rxjava-hot-vs-cold-observable/)
+> - [RxJava Ninja: Hot and Cold Observables](https://medium.com/tompee/rxjava-ninja-hot-and-cold-observables-19b30d6cc2fa)
+
+27. **What is the difference between `map` and `flatMap`?**
+> - [When do you use map vs flatMap in RxJava?](https://stackoverflow.com/questions/22847105/when-do-you-use-map-vs-flatmap-in-rxjava)
+> - [Map vs FlatMap](https://namitamalik.github.io/Map-vs-FlatMap/)
+
+# Git
+28. **Describe branching strategies at your last workplace**
