@@ -56,7 +56,7 @@
 - [What do you know about View Binding?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20View%20Binding.md)
 - [What is the difference between view binding and data binding?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20the%20difference%20between%20view%20binding%20and%20data%20binding.md)
 - [What do you know about DataStore?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20you%20know%20about%20DataStore.md)
-- [What do you know about App Startup?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20App%20Startup.md)
+- [What do you know about App Startup library?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20App%20Startup%20library.md)
 - [What do you know about Activity Result APIs?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Activity%20Result%20APIs.md)
 
 ## Android manifest
