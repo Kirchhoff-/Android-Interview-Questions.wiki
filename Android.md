@@ -104,3 +104,4 @@
 - [What is ANR?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20ANR.md)
 - [What do you know about app startup time?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20app%20startup%20time.md)
 - [What do you know about Lint?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/ff6c77c42013a56a816a5bb65b6703a41bf074f3/Android/What%20do%20you%20know%20about%20Lint.md)
+- [What ways do you know to reduce the size of an application?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20ways%20do%20you%20know%20to%20reduce%20the%20size%20of%20an%20application.md)
