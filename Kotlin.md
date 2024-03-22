@@ -20,6 +20,7 @@
 - [What is the difference between “*” and “Any” in generics](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20*%20and%20Any%20in%20generics.md)
 - [What is enum?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Enum.md)
 - [What do you know about type aliases?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20type%20aliases.md)
+- [What do you know about operator overloading?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20operator%20overloading.md)
 
 ## Classes
 - [What do you know about data classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20data%20classes.md)
