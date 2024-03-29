@@ -128,9 +128,8 @@ If you have a list of questions for a middle android developer that you want to 
 > - [RxJava: Hot vs Cold Observable](https://mouaad.aallam.com/rxjava-hot-vs-cold-observable/)
 > - [RxJava Ninja: Hot and Cold Observables](https://medium.com/tompee/rxjava-ninja-hot-and-cold-observables-19b30d6cc2fa)
 
-27. **What is the difference between `map` and `flatMap`?**
+27. [**What is the difference between `map` and `flatMap`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What's%20the%20difference%20between%20map%20and%20flatMap.md)
 > - [When do you use map vs flatMap in RxJava?](https://stackoverflow.com/questions/22847105/when-do-you-use-map-vs-flatmap-in-rxjava)
-> - [Map vs FlatMap](https://namitamalik.github.io/Map-vs-FlatMap/)
 
 # Git
 28. **Describe branching strategies at your last workplace**
