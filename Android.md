@@ -107,3 +107,4 @@
 - [What do you know about Lint?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/ff6c77c42013a56a816a5bb65b6703a41bf074f3/Android/What%20do%20you%20know%20about%20Lint.md)
 - [What ways do you know to reduce the size of an application?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20ways%20do%20you%20know%20to%20reduce%20the%20size%20of%20an%20application.md)
 - [What do you know about downloadable fonts?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20downloadable%20fonts.md)
+- [What do you know about Splash screen and SplashScreen library?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Splash%20screen%20and%20SplashScreen%20library.md)
