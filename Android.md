@@ -69,7 +69,7 @@
 - [What do you know about Intent Filter?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Intent%20Filter.md)
 
 ## Intents
-- [What are Intents?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20are%20Intents.md)
+- [What do you know about Intents?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Intents.md)
 - [What is Pending Intent?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20are%20Pending%20Intent.md)
 - [What is Sticky Intent?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20are%20Sticky%20Intent.md)
 
