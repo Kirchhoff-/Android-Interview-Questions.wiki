@@ -101,6 +101,7 @@
 - [What do you know about Play Feature Delivery?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Play%20Feature%20Delivery.md)
 - [What is Play App Signing?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Play%20App%20Signing.md)
 - [What tools for multithreading do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20tools%20for%20multithreading%20do%20you%20know.md)
+- [What is background task and how it should be performed?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20background%20task%20and%20how%20it%20should%20be%20performed.md)
 - [What do you know about tasks and the back stack?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20tasks%20and%20the%20back%20stack.md)
 - [What do you know about accessibility?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20accessibility.md)
 - [What is ANR?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20ANR.md)
