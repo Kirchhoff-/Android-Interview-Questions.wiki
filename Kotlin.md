@@ -21,6 +21,7 @@
 - [What is enum?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Enum.md)
 - [What do you know about type aliases?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20type%20aliases.md)
 - [What do you know about operator overloading?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20operator%20overloading.md)
+- [What do you know about functional interfaces?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20functional%20interfaces.md)
 
 ## Classes
 - [What do you know about data classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20data%20classes.md)
