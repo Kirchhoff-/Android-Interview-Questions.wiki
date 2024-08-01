@@ -63,7 +63,6 @@
 
 ## Interfaces
 - [What is `interface`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What's%20interface.md)
-- [What is functional interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20functional%20interface.md)
 - [What do you know about default method in interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20default%20method%20in%20interface.md)
 - [What is the difference between Abstract class and Interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Abstract%20class%20and%20Interfaces.md)
 - [What do you know about Comparable interface?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Comparable%20interface%20in%20java.md)
