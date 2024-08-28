@@ -32,7 +32,7 @@ If you have a list of questions for a middle android developer that you want to 
 > - [Nested and inner classes﻿](https://kotlinlang.org/docs/nested-classes.html)
 > - [Kotlin Nested class and Inner class](https://www.geeksforgeeks.org/kotlin-nested-class-and-inner-class/)
 
-6. [**What is `companion object`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20Companion%20Objects.md)
+6. [**What do you know about `companion object`**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20companion%20object.md)
 > - [Companion objects](https://kotlinlang.org/docs/object-declarations.html#companion-objects)
 > - [A true companion: exploring Kotlin’s companion objects](https://proandroiddev.com/a-true-companion-exploring-kotlins-companion-objects-dbd864c0f7f5)
 
