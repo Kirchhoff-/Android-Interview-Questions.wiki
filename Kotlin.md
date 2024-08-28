@@ -1,7 +1,6 @@
 ## Main
 - [Describe nullability and null safety](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Describe%20nullability%20and%20null%20safety.md)
 - [What is the difference between nested classes and inner classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Difference%20between%20Nested%20Class%20and%20Inner%20Class.md)
-- [What's Companion Objects?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20Companion%20Objects.md)
 - [What scope function do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Scope%20functions.md)
 - [Describe visibility modifiers](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Visibility%20modifiers.md)
 - [What do you know about Any, Nothing, Unit types?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20Any%2C%20Nothing%2C%20Unit%20types.md)
@@ -13,6 +12,7 @@
 - [What do you know about extensions?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20extensions%3F.md)
 - [What is infix function?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20infix%20function.md)
 - [What is init block?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20init%20block.md)
+- [What do you know about `companion object`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20companion%20object.md)
 - [What do you know about delegated properties?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20delegated%20properties.md)
 - [What do you know about JvmOverloads annotation?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20JvmOverloads%20annotation.md)
 - [What do you know about JvmStatic and JvmField annotations?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20JvmStatic%20and%20JvmField%20annotations.md)
