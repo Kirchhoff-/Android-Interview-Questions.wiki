@@ -7,16 +7,16 @@ If you don't agree with this list or have suggestions on what to change/add to i
 If you have a list of questions for a middle android developer that you want to share, please create a pull request, it's always welcome.
 
 # General
-1. [**What is the difference between `abstract class` and `interface`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20Abstract%20class%20and%20Interfaces.md)
-> - [Difference between Abstract Class and Interface in Java](https://www.geeksforgeeks.org/difference-between-abstract-class-and-interface-in-java/)
-> - [What is the difference between an interface and abstract class?](https://stackoverflow.com/questions/1913098/what-is-the-difference-between-an-interface-and-abstract-class)
-
-2. [**What do you know about YAGNI, KISS, DRY?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20YAGNI%2C%20KISS%2C%20DRY.md)
+1. [**What do you know about YAGNI, KISS, DRY?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20YAGNI%2C%20KISS%2C%20DRY.md)
 > - [Yagni](https://martinfowler.com/bliki/Yagni.html)
 > - [The KISS Principle in Software Development – Everything You Need to Know](https://www.unthinkable.co/blog/the-kiss-principle-in-software-development-everything-you-need-to-know/)
 > - [The DRY Principle: Reducing Redundancy for Clean Code](https://medium.com/@sebastiansastre/the-dry-principle-reducing-redundancy-for-clean-code-46b777769ff)
 
 # Kotlin
+2. [**What is the difference between `abstract class` and `interface`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20abstract%20class%20and%20interface.md)
+> - [Interfaces and Abstract Classes](https://app.studyraid.com/en/read/2427/49034/interfaces-and-abstract-classes)
+> - [What is the difference between an interface and abstract class?](https://stackoverflow.com/questions/1913098/what-is-the-difference-between-an-interface-and-abstract-class)
+
 3. [**Describe nullability and null safety**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Describe%20nullability%20and%20null%20safety.md)
 > - [Nullability in Java and Kotlin﻿](https://kotlinlang.org/docs/java-to-kotlin-nullability-guide.html)
 > - [Null safety﻿](https://kotlinlang.org/docs/null-safety.html)
