@@ -10,7 +10,7 @@
 - [What is casting?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20casting.md)
 - [What methods of Object class do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20the%20methods%20of%20Object%20class.md)
 - [What do you know about anonymous classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20are%20anonymous%20classes.md)
-- [What is the difference between final, finally and finalize?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20final%2C%20finally%20and%20finalize.md)
+- [What is the difference between `final`, `finally` and `finalize`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20final%2C%20finally%20and%20finalize.md)
 - [What is the difference between int and Integer?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20int%20and%20Integer.md)
 - [What is the difference between inner classes and static nested classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Difference%20between%20static%20and%20regular%20nested%20classes.md)
 - [What do you know about try-catch-finally?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/try-catch-finally.md)
