@@ -3,7 +3,7 @@
 - [Do objects get passed by reference or value?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Do%20objects%20get%20passed%20by%20reference%20or%20value.md)
 - [Describe method signature](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Method%20signature.md)
 - [What is the difference between overriding and overloading?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20the%20difference%20between%20overriding%20and%20overloading.md)
-- [Describe access modifies](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Access%20modifiers.md)
+- [What do you know about access modifiers?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20access%20modifiers.md)
 - [Can a constructor be inherited?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Can%20a%20constructor%20be%20inherited.md)
 - [Can a static method be overridden?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/Can%20a%20static%20method%20be%20overridden.md)
 - [What is `enum`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20is%20enum.md)
