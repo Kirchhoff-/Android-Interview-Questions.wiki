@@ -37,9 +37,9 @@ If you have a list of questions for a middle android developer that you want to 
 > - [Extensions](https://kotlinlang.org/docs/extensions.html)
 > - [Extension Functions in Kotlin](https://www.baeldung.com/kotlin/extension-methods)
 
-8. [**What's the difference between `lazy` and `lateinit`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%27s%20the%20difference%20between%20lazy%20and%20lateinit.md)
-> - [Property initialization using "by lazy" vs. "lateinit"](https://stackoverflow.com/questions/36623177/property-initialization-using-by-lazy-vs-lateinit)
-> - [Kotlin: When to Use Lazy or Lateinit](https://bignerdranch.com/blog/kotlin-when-to-use-lazy-or-lateinit/)
+8. [**What is the difference between `lazy` and `lateinit`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20lazy%20and%20lateinit.md)
+> - [Property initialization using `by lazy` vs. `lateinit`](https://stackoverflow.com/questions/36623177/property-initialization-using-by-lazy-vs-lateinit)
+> - [Initializing `lazy` and `lateinit` variables in Kotlin](https://blog.logrocket.com/initializing-lazy-lateinit-variables-kotlin/)
 
 9. [**What do you know about `Object` keyword?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Object%20keyword.md)
 > - [Object expressions and declarations﻿](https://kotlinlang.org/docs/object-declarations.html)
