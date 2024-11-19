@@ -63,9 +63,9 @@ If you have a list of questions for a junior android developer that you want to 
 > - [Extensions](https://kotlinlang.org/docs/extensions.html)
 > - [Extension Functions in Kotlin](https://www.baeldung.com/kotlin/extension-methods)
 
-13. [**What is the difference between lazy and lateinit?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20the%20difference%20between%20lazy%20and%20lateinit.md)
-> - [Property initialization using "by lazy" vs. "lateinit"](https://stackoverflow.com/questions/36623177/property-initialization-using-by-lazy-vs-lateinit)
-> - [lateinit vs lazy Property in Kotlin](https://agrawalsuneet.github.io/blogs/lateinit-vs-lazy-property-in-kotlin)
+13. [**What is the difference between `lazy` and `lateinit`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20lazy%20and%20lateinit.md)
+> - [Property initialization using `by lazy` vs. `lateinit`](https://stackoverflow.com/questions/36623177/property-initialization-using-by-lazy-vs-lateinit)
+> - [Initializing `lazy` and `lateinit` variables in Kotlin](https://blog.logrocket.com/initializing-lazy-lateinit-variables-kotlin/)
 
 14. [**What are coroutines?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20are%20coroutines.md)
 > - [Coroutines basics](https://kotlinlang.org/docs/coroutines-basics.html)
