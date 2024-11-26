@@ -41,9 +41,9 @@ If you have a list of questions for a middle android developer that you want to 
 > - [Property initialization using `by lazy` vs. `lateinit`](https://stackoverflow.com/questions/36623177/property-initialization-using-by-lazy-vs-lateinit)
 > - [Initializing `lazy` and `lateinit` variables in Kotlin](https://blog.logrocket.com/initializing-lazy-lateinit-variables-kotlin/)
 
-9. [**What do you know about `Object` keyword?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Object%20keyword.md)
+9. [**What do you know about the `object` keyword?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20object%20keyword.md)
 > - [Object expressions and declarations﻿](https://kotlinlang.org/docs/object-declarations.html)
-> - [Object keyword in Kotlin](https://en.proft.me/2019/08/26/object-keyword-kotlin/)
+> - [Understanding the Object Keyword in Kotlin](https://medium.com/softaai-blogs/understanding-the-object-keyword-in-kotlin-5902bc8cd6a4)
 > - [Objects in Kotlin: Create safe singletons in one line of code](https://antonioleiva.com/objects-kotlin/)
 
 # Android
