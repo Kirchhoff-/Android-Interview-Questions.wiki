@@ -24,9 +24,10 @@ If you have a list of questions for a middle android developer that you want to 
 > - [Nullability in Java and Kotlin﻿](https://kotlinlang.org/docs/java-to-kotlin-nullability-guide.html)
 > - [Null safety﻿](https://kotlinlang.org/docs/null-safety.html)
 
-4. [**What do you know about `lateinit` keyword?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20lateinit.md)
-> - [Late-initialized properties and variables](https://kotlinlang.org/docs/properties.html#late-initialized-properties-and-variables)
-> - [Kotlin lateinit (Late Initialization): Full Guide With Examples](https://www.tutorialsfreak.com/kotlin-tutorial/kotlin-lateinit)
+4. [**What do you know about `lateinit` keyword?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20lateinit.md)
+> - [Kotlin `lateinit` (Late Initialization): Full Guide With Examples](https://www.tutorialsfreak.com/kotlin-tutorial/kotlin-lateinit)
+> - [Kotlin `lateinit`: A Complete Guide to Mastering Late Initialization in Kotlin](https://www.dhiwise.com/post/kotlin-lateinit-a-complete-guide-to-late-initialization)
+> - [Lateinit and Lazy Property in Kotlin](https://medium.com/@guruprasadhegde4/lateinit-and-lazy-property-in-kotlin-8776c67878a0)
 
 5. [**Difference between Nested Class and Inner Class**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Difference%20between%20Nested%20Class%20and%20Inner%20Class.md)
 > - [Nested and inner classes﻿](https://kotlinlang.org/docs/nested-classes.html)
