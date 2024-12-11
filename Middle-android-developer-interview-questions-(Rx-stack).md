@@ -47,7 +47,7 @@ If you have a list of questions for a middle android developer that you want to 
 > - [Objects in Kotlin: Create safe singletons in one line of code](https://antonioleiva.com/objects-kotlin/)
 
 # Android
-10. [**What is `Context`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What's%20Context.md)
+10. [**What is `Context`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Context.md)
 > - [Mastering Android context](https://www.freecodecamp.org/news/mastering-android-context-7055c8478a22/)
 > - [Which Context should I use in Android?](https://medium.com/@ali.muzaffar/which-context-should-i-use-in-android-e3133d00772c)
 > - [Fully understand Context in Android](https://ericyang505.github.io/android/Context.html)
