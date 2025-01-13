@@ -111,3 +111,4 @@
 - [What do you know about downloadable fonts?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20downloadable%20fonts.md)
 - [What do you know about Splash screen and SplashScreen library?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Splash%20screen%20and%20SplashScreen%20library.md)
 - [What do you know about App Shortcuts?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20App%20Shortcuts.md)
+- [What is `StrictMode`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20StrictMode.md)
