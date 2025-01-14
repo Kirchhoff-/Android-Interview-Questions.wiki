@@ -1,6 +1,6 @@
 ## Main
 - [Describe nullability and null safety](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Describe%20nullability%20and%20null%20safety.md)
-- [What is the difference between nested classes and inner classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Difference%20between%20Nested%20Class%20and%20Inner%20Class.md)
+- [What is the difference between nested classes and inner classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20nested%20class%20and%20inner%20class.md)
 - [What scope function do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Scope%20functions.md)
 - [Describe visibility modifiers](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Visibility%20modifiers.md)
 - [What do you know about Any, Nothing, Unit types?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20Any%2C%20Nothing%2C%20Unit%20types.md)
