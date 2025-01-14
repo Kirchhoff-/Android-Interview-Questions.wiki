@@ -29,9 +29,10 @@ If you have a list of questions for a middle android developer that you want to 
 > - [Kotlin `lateinit`: A Complete Guide to Mastering Late Initialization in Kotlin](https://www.dhiwise.com/post/kotlin-lateinit-a-complete-guide-to-late-initialization)
 > - [Lateinit and Lazy Property in Kotlin](https://medium.com/@guruprasadhegde4/lateinit-and-lazy-property-in-kotlin-8776c67878a0)
 
-5. [**Difference between Nested Class and Inner Class**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Difference%20between%20Nested%20Class%20and%20Inner%20Class.md)
+5. [**What is the difference between nested class and inner class?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20nested%20class%20and%20inner%20class.md)
 > - [Nested and inner classes﻿](https://kotlinlang.org/docs/nested-classes.html)
-> - [Kotlin Nested class and Inner class](https://www.geeksforgeeks.org/kotlin-nested-class-and-inner-class/)
+> - [Understanding Inner Classes and Nested Classes in Kotlin](https://blog.evanemran.info/understanding-inner-classes-and-nested-classes-in-kotlin)
+> - [What is the purpose of inner class in kotlin?](https://stackoverflow.com/questions/59436139/what-is-the-purpose-of-inner-class-in-kotlin)
 
 6. [**What do you know about `companion object`**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20companion%20object.md)
 > - [Companion objects](https://kotlinlang.org/docs/object-declarations.html#companion-objects)
