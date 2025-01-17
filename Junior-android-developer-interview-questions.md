@@ -22,7 +22,7 @@ If you have a list of questions for a junior android developer that you want to 
 > - [Java Interfaces](https://jenkov.com/tutorials/java/interfaces.html)
 > - [Interface (Java)](https://en.wikipedia.org/wiki/Interface_(Java))
 
-4. [**What do you know about `try`-`catch`-`finally`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/try-catch-finally.md)
+4. [**What do you know about `try`-`catch`-`finally`?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Java/What%20do%20you%20know%20about%20try-catch-finally.md)
 > - [Basic try-catch-finally Exception Handling in Java](https://jenkov.com/tutorials/java-exception-handling/basic-try-catch-finally.html)
 > - [Java try catch finally Blocks](https://howtodoinjava.com/java/exception-handling/try-catch-finally/)
 > - [Flow control in try catch finally in Java](https://www.geeksforgeeks.org/flow-control-in-try-catch-finally-in-java/)
