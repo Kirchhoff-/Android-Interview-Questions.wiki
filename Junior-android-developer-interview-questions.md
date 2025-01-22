@@ -42,9 +42,9 @@ If you have a list of questions for a junior android developer that you want to 
 > - [Internal Working of HashMap in Java](https://www.geeksforgeeks.org/internal-working-of-hashmap-java/)
 
 # Kotlin
-8. [**What do you know about data classes?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20data%20classes.md)
+8. [**What do you know about data classes?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20data%20classes.md)
 > - [Data classes](https://kotlinlang.org/docs/data-classes.html)
-> - [Kotlin Data Class](https://www.digitalocean.com/community/tutorials/kotlin-data-class)
+> - [Data Class in Kotlin](https://www.tutorialsfreak.com/kotlin-tutorial/kotlin-data-class)
 
 9. [**What do you know about sealed classes?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/sealed%20classes.md)
 > - [Sealed classes and interfaces](https://kotlinlang.org/docs/sealed-classes.html)
