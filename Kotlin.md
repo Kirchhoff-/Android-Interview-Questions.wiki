@@ -24,7 +24,7 @@
 - [What do you know about functional interfaces?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20functional%20interfaces.md)
 
 ## Classes
-- [What do you know about data classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20data%20classes.md)
+- [What do you know about data classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20data%20classes.md)
 - [What do you know about sealed classes and interfaces?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20sealed%20classes%20and%20interfaces.md)
 - [What do you know about inline classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20inline%20class.md)
 
