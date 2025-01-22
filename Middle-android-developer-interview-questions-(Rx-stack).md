@@ -24,9 +24,9 @@ If you have a list of questions for a middle android developer that you want to 
 4. [**What scope functions do you know?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/Scope%20functions.md)
 > - [Scope functions﻿](https://kotlinlang.org/docs/scope-functions.html)
 
-5. [**What do you know about data classes?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What's%20data%20classes.md)
+5. [**What do you know about data classes?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20data%20classes.md)
 > - [Data classes](https://kotlinlang.org/docs/data-classes.html)
-> - [Kotlin Data Class](https://www.digitalocean.com/community/tutorials/kotlin-data-class)
+> - [Data Class in Kotlin](https://www.tutorialsfreak.com/kotlin-tutorial/kotlin-data-class)
 
 6. [**What do you know about sealed classes and interfaces?**](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20sealed%20classes%20and%20interfaces.md)
 > - [Sealed classes and interfaces﻿](https://kotlinlang.org/docs/sealed-classes.html)
