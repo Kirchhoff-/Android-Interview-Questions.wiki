@@ -13,3 +13,4 @@
 - [What do you know about OkHttp?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Libraries/What%20do%20you%20know%20about%20OkHttp.md)
 - [What do you know about OkHttp interceptors?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Libraries/What%20do%20you%20know%20about%20OkHttp%20interceptors.md)
 - [What do you know about Retrofit?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Libraries/What%20do%20you%20know%20about%20Retrofit.md)
+- [What JSON serialization & deserialization libraries do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Libraries/What%20JSON%20serialization%20%26%20deserialization%20libraries%20do%20you%20know.md)
