@@ -35,6 +35,7 @@
 - [What is Fragment?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Fragment.md)
 - [Describe Fragment lifecycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Describe%20Fragment%20lifecycle.md)
 - [How to communicate with fragments?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/How%20to%20communicate%20with%20fragments.md)
+- [What is the difference between `Activity` and `Fragment`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20the%20difference%20between%20Activity%20and%20Fragment.md)
 
 ## Compose
 - [What is Jetpack Compose?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20Jetpack%20Compose.md)
