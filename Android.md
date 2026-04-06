@@ -89,6 +89,7 @@
 - [What is Gradle?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20gradle.md)
 - [What is the difference between build type, product flavor and build variant?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/Build%20Type%2C%20Product%20Flavor%2C%20Build%20Variant.md)
 - [What do you know about Version catalog?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20Version%20catalog.md)
+- [What is the difference between `implementation`, `api`, `compileOnly` and `runtimeOnly` dependencies in Gradle?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20is%20the%20difference%20between%20implementation%2C%20api%2C%20compileOnly%20and%20runtimeOnly%20dependencies%20in%20Gradle.md)
 
 ## Android collections
 - [What do you know about ArrayMap?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Android/What%20do%20you%20know%20about%20ArrayMap.md)
