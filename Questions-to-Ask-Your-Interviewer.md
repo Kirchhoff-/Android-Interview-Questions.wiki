@@ -69,3 +69,39 @@ This question helps you understand how the team plans work, collaborates, and wh
 🔗 Source: [3 Questions Experienced Developers Ask to Reveal a Bad Workplace](https://medium.com/codex/3-questions-experienced-developers-ask-to-reveal-a-bad-workplace-34a8d344615a)
 
 </details>
+
+---
+
+## ❓ How do you handle “urgent” tasks?
+
+<details>
+<summary>Why this matters & what to look for</summary>
+
+**Why ask this?**  
+This question helps you understand how the company approaches urgency, prioritization, and planning. It can reveal whether “urgent” work is truly business-critical or a result of poor planning and constant firefighting.
+
+**Follow-up questions to ask:**
+- When was the last time your team had a high-priority or “urgent” task?
+- What caused it — was it expected or unexpected?
+- How often do such situations happen (e.g., weekly, monthly)?
+- How do you define something as “urgent”?
+- What percentage of your work is typically considered urgent?
+- How do urgent tasks affect your planned work (e.g., sprint commitments)?
+- Do you re-plan the sprint when something urgent appears, or add it on top?
+- Who is usually responsible for handling urgent issues?
+- Do you perform root cause analysis after urgent incidents? If yes, what does that process look like?
+- Can you give an example of a recent urgent issue and what changed after it?
+
+**Red flags:**
+- “Everything is urgent” or no clear definition of urgency  
+- Frequent interruptions to planned work (urgent tasks are the norm, not the exception)  
+- Urgent work is added on top without re-planning  
+- The same types of issues happen repeatedly  
+- No clear ownership of urgent incidents  
+- Reliance on “hero developers” to fix critical issues  
+- No root cause analysis or follow-up after incidents  
+- Vague answers with no concrete examples  
+- Inability to explain what changed after past incidents  
+- Signs of constant firefighting or reactive culture  
+
+</details>
