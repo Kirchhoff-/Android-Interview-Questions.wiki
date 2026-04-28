@@ -105,3 +105,31 @@ This question helps you understand how the company approaches urgency, prioritiz
 - Signs of constant firefighting or reactive culture  
 
 </details>
+
+---
+
+## ❓ How does your team support learning and growth?
+
+<details>
+<summary>Why this matters & what to look for</summary>
+
+**Why ask this?**  
+This question helps you understand whether the team invests in long-term growth or is focused only on short-term delivery. It can reveal if there is space for learning, improving skills, and working on meaningful challenges — or if the team is stuck in repetitive work with little opportunity to grow.
+
+**Follow-up questions to ask:**
+- How do you support learning new technologies or skills?
+- Is there time allocated for learning, or is it expected to happen outside of work?
+- How often do developers work on new or unfamiliar problems?
+- Do developers have a say in what they work on?
+- How do you handle situations when someone wants to switch areas or try something new?
+- Are there opportunities to work on different parts of the system or product?
+
+**Red flags:**
+- Learning is expected to happen only in personal time  
+- Work is highly repetitive with little variation  
+- No support for exploring new technologies or approaches  
+- Developers have little control over their work  
+- Focus only on delivery with no investment in long-term improvement  
+- Vague answers like “you can grow if you want”  
+
+</details>
