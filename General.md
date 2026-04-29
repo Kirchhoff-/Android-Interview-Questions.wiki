@@ -36,6 +36,7 @@
 ## Git
 - [What is the difference between git rebase and git merge?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/Difference%20between%20git%20rebase%20and%20git%20merge.md)
 - [What is the difference between git pull and git fetch?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20git%20pull%20and%20git%20fetch.md)
+- [What do you know about `git cherry-pick`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20git%20cherry-pick.md)
 
 ## Other
 - [What is Agile?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20Agile.md)
