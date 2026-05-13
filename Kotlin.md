@@ -24,6 +24,7 @@
 - [What do you know about functional interfaces?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20functional%20interfaces.md)
 - [What is the difference between functional interfaces and type aliases?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20functional%20interfaces%20and%20type%20aliases.md)
 - [What do you know about Rich Errors?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20Rich%20Errors.md)
+- [What do you know about reflection?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20reflection.md)
 
 ## Classes
 - [What do you know about data classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20data%20classes.md)
