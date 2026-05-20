@@ -10,3 +10,4 @@ Challenges in this section focus on:
 - implementation details.
 
 ## Challenges
+[Minimum Common Value](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Minimum%20Common%20Value.md)
