@@ -11,3 +11,5 @@ Challenges in this section focus on:
 
 ## Challenges
 [Minimum Common Value](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Minimum%20Common%20Value.md)
+
+[Power of Two](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Power%20of%20Two.md)
