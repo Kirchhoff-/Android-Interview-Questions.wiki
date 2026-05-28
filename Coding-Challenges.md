@@ -17,3 +17,5 @@ Challenges in this section focus on:
 [Plus One](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Plus%20One.md)
 
 [Two sum](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Two%20sum.md)
+
+[Valid Parentheses](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Valid%20Parentheses.md)
