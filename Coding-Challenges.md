@@ -19,3 +19,5 @@ Challenges in this section focus on:
 [Two sum](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Two%20sum.md)
 
 [Valid Parentheses](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Valid%20Parentheses.md)
+
+[Remove duplicates from Sorted List](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Remove%20duplicates%20from%20Sorted%20List.md)
