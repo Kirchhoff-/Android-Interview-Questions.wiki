@@ -27,6 +27,7 @@
 - [What do you know about reflection?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20reflection.md)
 - [What do you know about lambda expressions?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20lambda%20expressions.md)
 - [What is the difference between `object` and `companion object`?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20is%20the%20difference%20between%20object%20and%20companion%20object.md)
+- [What do you know about guard conditions?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20guard%20conditions.md)
 
 ## Classes
 - [What do you know about data classes?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Kotlin/What%20do%20you%20know%20about%20data%20classes.md)
