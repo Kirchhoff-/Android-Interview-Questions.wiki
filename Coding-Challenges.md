@@ -21,3 +21,5 @@ Challenges in this section focus on:
 [Valid Parentheses](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Valid%20Parentheses.md)
 
 [Remove duplicates from Sorted List](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Remove%20duplicates%20from%20Sorted%20List.md)
+
+[Number of 1 Bits](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Number%20of%201%20Bits.md)
