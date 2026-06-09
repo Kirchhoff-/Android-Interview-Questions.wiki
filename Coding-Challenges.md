@@ -23,3 +23,5 @@ Challenges in this section focus on:
 [Remove duplicates from Sorted List](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Remove%20duplicates%20from%20Sorted%20List.md)
 
 [Number of 1 Bits](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Number%20of%201%20Bits.md)
+
+[Length of Last Word](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Length%20of%20Last%20Word.md)
