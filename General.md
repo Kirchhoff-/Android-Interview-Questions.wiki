@@ -51,3 +51,4 @@
 - [What do you know about asymmetric key encryption?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20asymmetric%20key%20encryption.md)
 - [What is the difference between symmetric and asymmetric encryption?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20is%20the%20difference%20between%20symmetric%20and%20asymmetric%20encryption.md)
 - [What do you know about CI?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20CI.md)
+- [What do you know about feature flags?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20feature%20flags.md)
