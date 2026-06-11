@@ -25,3 +25,5 @@ Challenges in this section focus on:
 [Number of 1 Bits](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Number%20of%201%20Bits.md)
 
 [Length of Last Word](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Length%20of%20Last%20Word.md)
+
+[Sqrt(x)](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Sqrt(x).md)
