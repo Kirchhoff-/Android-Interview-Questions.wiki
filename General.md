@@ -27,6 +27,7 @@
 - [What do you know about ssl certificates?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20ssl%20certificates.md)
 - [What do you know about certificate transparency?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20certificate%20transparency.md)
 - [What do you know about certificate pinning?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20certificate%20pinning.md)
+- [What do you know about WebSocket?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/What%20do%20you%20know%20about%20WebSocket.md)
 
 ## Multithreading
 - [What is the difference between concurrency and parallelism?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/General/Concurrency%20vs%20Parallelism.md)
