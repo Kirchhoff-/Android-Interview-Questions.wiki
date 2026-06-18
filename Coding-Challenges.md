@@ -31,3 +31,5 @@ Challenges in this section focus on:
 [First Bad Version](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/First%20Bad%20Version.md)
 
 [Remove duplicates from Sorted Array](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Remove%20duplicates%20from%20Sorted%20Array.md)
+
+[Search Insert Position](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Search%20Insert%20Position.md)
