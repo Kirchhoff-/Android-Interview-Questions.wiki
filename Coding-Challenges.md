@@ -37,3 +37,5 @@ Challenges in this section focus on:
 [Best Time to Buy and Sell Stock](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Best%20Time%20to%20Buy%20and%20Sell%20Stock.md)
 
 [Contains Duplicate](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Contains%20Duplicate.md)
+
+[Find The Highest Altitude](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Find%20the%20Highest%20Altitude.md)
