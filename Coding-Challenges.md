@@ -41,3 +41,5 @@ Challenges in this section focus on:
 [Find The Highest Altitude](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Find%20the%20Highest%20Altitude.md)
 
 [Power of Three](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Power%20of%20Three.md)
+
+[Maximum Depth of Binary Tree](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Maximum%20Depth%20of%20Binary%20Tree.md)
