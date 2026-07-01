@@ -4,6 +4,7 @@
 - [What Subjects types do you know?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/Subjects%20types.md)
 - [What is backpressure?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What's%20backpressure.md)
 - [What is the difference between cold and hot observables?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/What%20is%20the%20difference%20between%20cold%20and%20hot%20observables.md)
+- [How to transform COLD observables to HOT and vice versa?](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/How%20transofrm%20COLD%20observables%20to%20HOT%20and%20via%20versa.md)
 
 ## Operators
 - [Give an example of combining operators](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Rx/Give%20example%20of%20combining%20operators.md)
