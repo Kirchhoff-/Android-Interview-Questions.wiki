@@ -47,3 +47,5 @@ Challenges in this section focus on:
 [Majority Element](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Majority%20Element.md)
 
 [Majority Element II](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Majority%20Element%20II.md)
+
+[Third Maximum Number](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Third%20Maximum%20Number.md)
