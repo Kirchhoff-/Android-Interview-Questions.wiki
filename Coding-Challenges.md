@@ -55,3 +55,5 @@ Challenges in this section focus on:
 [Remove Element](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Remove%20Element.md)
 
 [Isomorphic Strings](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Isomorphic%20Strings.md)
+
+[Power of Four](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Power%20of%20Four.md)
