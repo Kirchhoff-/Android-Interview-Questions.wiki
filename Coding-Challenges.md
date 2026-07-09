@@ -57,3 +57,5 @@ Challenges in this section focus on:
 [Isomorphic Strings](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Isomorphic%20Strings.md)
 
 [Power of Four](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Power%20of%20Four.md)
+
+[Summary Ranges](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Summary%20Ranges.md)
