@@ -59,3 +59,5 @@ Challenges in this section focus on:
 [Power of Four](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Power%20of%20Four.md)
 
 [Summary Ranges](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Summary%20Ranges.md)
+
+[Ugly Number](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Ugly%20Number.md)
