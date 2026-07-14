@@ -65,3 +65,5 @@ Challenges in this section focus on:
 [Excel Sheet Column](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Excel%20Sheet%20Column.md)
 
 [Find the Difference](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Find%20the%20Difference.md)
+
+[Move Zeroes](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Move%20Zeroes.md)
