@@ -67,3 +67,5 @@ Challenges in this section focus on:
 [Find the Difference](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Find%20the%20Difference.md)
 
 [Move Zeroes](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Move%20Zeroes.md)
+
+[Remove Linked List Elements](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Remove%20Linked%20List%20Elements.md)
