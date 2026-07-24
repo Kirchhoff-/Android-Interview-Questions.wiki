@@ -77,3 +77,5 @@ Challenges in this section focus on:
 [Linked List Cycle](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Linked%20List%20Cycle.md)
 
 [Middle of the Linked List](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Middle%20of%20the%20Linked%20List.md)
+
+[Palindrome Linked List](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Palindrome%20Linked%20List.md)
