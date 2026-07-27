@@ -79,3 +79,5 @@ Challenges in this section focus on:
 [Middle of the Linked List](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Middle%20of%20the%20Linked%20List.md)
 
 [Palindrome Linked List](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Palindrome%20Linked%20List.md)
+
+[Convert Binary Number in a Linked List to Integer](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Convert%20Binary%20Number%20in%20a%20Linked%20List%20to%20Integer.md)
