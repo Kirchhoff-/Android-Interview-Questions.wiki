@@ -87,3 +87,5 @@ Challenges in this section focus on:
 [Remove `N`th node from end of list](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Remove%20Nth%20node%20from%20end%20of%20list.md)
 
 [Add Two Numbers](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Add%20Two%20Numbers.md)
+
+[Reverse Bits](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Reverse%20Bits.md)
