@@ -89,3 +89,5 @@ Challenges in this section focus on:
 [Add Two Numbers](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Add%20Two%20Numbers.md)
 
 [Reverse Bits](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Reverse%20Bits.md)
+
+[Add Digits](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Add%20Digits.md)
