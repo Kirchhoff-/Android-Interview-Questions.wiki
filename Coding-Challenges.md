@@ -97,3 +97,5 @@ Challenges in this section focus on:
 [Number Complement](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Number%20Complement.md)
 
 [Reverse String](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Reverse%20String.md)
+
+[Reverse String II](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Reverse%20String%20II.md)
