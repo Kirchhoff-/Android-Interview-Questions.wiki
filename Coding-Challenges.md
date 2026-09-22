@@ -99,3 +99,5 @@ Challenges in this section focus on:
 [Reverse String](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Reverse%20String.md)
 
 [Reverse String II](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Reverse%20String%20II.md)
+
+[Valid Anagram](https://github.com/Kirchhoff-/Android-Interview-Questions/blob/master/Coding%20Challenges/Valid%20Anagram.md)
